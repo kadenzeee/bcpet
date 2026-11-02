@@ -4,7 +4,6 @@
 #include "G4UserEventAction.hh"
 
 class G4Event;
-
 class EventAction : public G4UserEventAction
 {
 public:
