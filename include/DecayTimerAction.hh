@@ -13,8 +13,7 @@ public:
     DecayTimerAction();
     ~DecayTimerAction() override = default;
 
-    G4ClassificationOfNewTrack
-    ClassifyNewTrack(const G4Track* track) override; // G4 internal named tracker
+    G4ClassificationOfNewTrack ClassifyNewTrack(const G4Track* track) override; // G4 internal named tracker
 
     G4double GetDecayTime() const { return decayTicker_; }
 
