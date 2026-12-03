@@ -5,8 +5,6 @@
 import subprocess, os, glob
 import numpy as np
 
-subprocess.run(["cd" ])
-
 def get_git_root():
     
     # Run git rev-parse to get the repository root
@@ -37,7 +35,7 @@ def random_tumour():
 
 def generate_dataset(name:str, 
     num_acquisitions:int = 10,
-    mean_num_samples:int = 5e5,
+    mean_num_samples:int = 5e4,
     std_num_samples:int = 1e4,
     ):
     
@@ -78,7 +76,7 @@ def generate_dataset(name:str,
 
 
 if __name__ == "__main__":
-    generate_dataset("test_dataset", num_acquisitions=10, mean_num_samples=5e5, std_num_samples=1e4)
+    generate_dataset("test_dataset", num_acquisitions=500, mean_num_samples=5e4, std_num_samples=1e4)
 
 
 
