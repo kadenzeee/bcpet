@@ -1,7 +1,8 @@
-./*
+.*
 /build
 /data
 /CMakeFiles
+
 *.pdf
 *.root
 *.txt
